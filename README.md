@@ -12,6 +12,15 @@ It currently includes three example scripts for **subject-dependent** training/t
 
 Training/testing is built on PyTorch Lightning, and logs are written with TensorBoard.
 
+## Key Features
+
+- **Lightweight Architecture**: LMSA-Net is designed to be computationally efficient while maintaining high accuracy for EEG-based emotion recognition.
+- **Multi-Scale Attention**: The network incorporates multi-scale temporal convolutions (kernel sizes: 16, 32, 64) to capture features at different time scales.
+- **SimAM Attention Module**: Utilizes parameter-free SimAM (Simple, Parameter-Free Attention Module) for spatial attention.
+- **Multiple Dataset Support**: Ready-to-use implementations for three major EEG emotion recognition datasets (SEED, SEED-IV, DEAP).
+- **Subject-Dependent Training**: Supports subject-dependent emotion recognition with trial-level stratified splits.
+- **Easy Experiment Tracking**: Integrated with TensorBoard for comprehensive logging and visualization.
+
 ## Requirements
 
 - Python 3.8.20
@@ -142,3 +151,28 @@ tensorboard --logdir <save_dir>/<name>/
 ```
 
 ## Acknowledgements
+
+We gratefully acknowledge the following datasets used in this work:
+
+- **SEED**: [SJTU Emotion EEG Dataset (SEED)](https://bcmi.sjtu.edu.cn/home/seed/seed.html)
+- **SEED-IV**: [SJTU Emotion EEG Dataset (SEED-IV)](https://bcmi.sjtu.edu.cn/home/seed/seed-iv.html)
+- **DEAP**: [DEAP: A Database for Emotion Analysis using Physiological Signals](http://eecs.qmul.ac.uk/mmv/datasets/deap/)
+
+This implementation is built on [PyTorch](https://pytorch.org/) and [PyTorch Lightning](https://lightning.ai/docs/pytorch/stable/).
+
+## Citation
+
+If you find this work useful, please consider citing our paper:
+
+```bibtex
+@article{lmsa-net,
+  title={LMSA-Net: A Lightweight Multi-Scale Attention Network for EEG-Based Emotion Recognition},
+  author={Your Name},
+  journal={Journal Name},
+  year={2024}
+}
+```
+
+## Contact
+
+For any questions or issues, please open an issue on this repository or contact the authors.
