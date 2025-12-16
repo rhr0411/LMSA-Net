@@ -167,11 +167,13 @@ If you find this work useful, please consider citing our paper:
 ```bibtex
 @article{lmsa-net,
   title={LMSA-Net: A Lightweight Multi-Scale Attention Network for EEG-Based Emotion Recognition},
-  author={Your Name},
-  journal={Journal Name},
+  author={{Author Names}},
+  journal={{Journal/Conference Name}},
   year={2024}
 }
 ```
+
+*Note: Please update the citation with actual publication details when available.*
 
 ## Contact
 
